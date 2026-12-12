@@ -106,3 +106,10 @@ figcaption { margin-top: .8rem; }
   .next-thumbnail { width: 5rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.project-specs { margin: 0; }
+.project-specs div { display: grid; grid-template-columns: minmax(6.5rem, 1fr) 2fr; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--rule); }
+.project-specs dt { color: var(--ink-2); }
+.project-specs dd { margin: 0; }
+.project-illustration { width: 100%; }
+.entry img[src$=".svg"] { object-fit: contain; object-position: center; background: var(--paper-tint); }

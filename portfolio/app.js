@@ -8,7 +8,19 @@ const cards=[...document.querySelectorAll('.project-card')];
 const filters=[...document.querySelectorAll('[data-filter]')];
 const more=document.querySelector('#show-all');
 let currentFilter='All',expanded=false;
-function renderWork(){let shown=0,total=0;cards.forEach(card=>{const category=card.dataset.category;const match=currentFilter==='All'||category===currentFilter||(currentFilter==='Websites'&&category==='Commerce');if(match)total++;const visible=match&&(expanded||currentFilter!=='All'||shown<6);card.hidden=!visible;if(visible)shown++;});filters.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter===currentFilter)));const counter=document.querySelector('.work-count');if(counter)counter.textContent=`Showing ${shown} of ${total} projects`;if(more)more.hidden=!(currentFilter==='All'&&!expanded);}
+function renderWork() {
+  const matching = cards.filter(card =>
+    currentFilter === 'All' || card.dataset.category.split(' ').includes(currentFilter)
+  );
+  const visible = new Set(expanded || currentFilter !== 'All' ? matching : matching.slice(0, 6));
+  cards.forEach(card => { card.hidden = !visible.has(card); });
+  filters.forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.filter === currentFilter));
+  });
+  const counter = document.querySelector('.work-count');
+  counter.textContent = `Showing ${visible.size} of ${matching.length} projects`;
+  more.hidden = visible.size === matching.length;
+}
 filters.forEach(button=>button.addEventListener('click',()=>{currentFilter=button.dataset.filter;expanded=currentFilter!=='All';renderWork();}));
 more?.addEventListener('click',()=>{expanded=true;renderWork();const next=cards[6]?.querySelector('a');next?.focus({preventScroll:true});});
 const dialog=document.querySelector('.image-dialog');

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 185" role="img" aria-label="Workflow diagram for Pharma distributor ERP">
+                  <rect x="8" y="8" width="404" height="169" fill="none" stroke="#1C1B19" stroke-width="1"/>
+                  <circle cx="78" cy="92" r="34" fill="none" stroke="#1C1B19" stroke-width="1"/>
+                  <circle cx="210" cy="92" r="34" fill="none" stroke="#9A3412" stroke-width="1.2"/>
+                  <circle cx="342" cy="92" r="34" fill="none" stroke="#1C1B19" stroke-width="1"/>
+                  <line x1="112" y1="92" x2="176" y2="92" stroke="#1C1B19" stroke-dasharray="3 3"/>
+                  <line x1="244" y1="92" x2="308" y2="92" stroke="#1C1B19" stroke-dasharray="3 3"/>
+                  <text x="78" y="96" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10.5" fill="#514E48">Orders</text>
+                  <text x="210" y="96" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10.5" font-weight="500" fill="#9A3412">Workflow</text>
+                  <text x="342" y="96" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10.5" fill="#514E48">Dispatch</text>
+                </svg>
