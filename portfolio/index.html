@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F3F0EA">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap">
 <title>Selected work | AppLCA</title>
 <link rel="stylesheet" href="styles.css">
 <script defer src="app.js">
@@ -10,19 +15,26 @@
 </head>
 <body id="top">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="port-header">
-<a href="index.html">
-<img src="assets/logoWithText.svg" alt="AppLCA portfolio">
-</a>
-<a href="index.html#work">Project index ↗</a>
+<header class="site-header">
+  <div class="section-wrap header-inner">
+    <a class="wordmark" href="index.html" aria-label="AppLCA portfolio">AppLCA</a>
+    <nav aria-label="Portfolio navigation"><a href="index.html#work">Project index</a></nav>
+  </div>
 </header>
 <main id="main">
 <section class="section-wrap port-intro">
-<h1>Selected work.</h1>
+<div class="hero-copy">
+<h1>Selected <em>work.</em></h1>
 <p>Websites, online stores and applications for businesses across India, Qatar and the UAE.</p>
+</div>
+<a class="feature-plate" href="hive-cakes/index.html">
+  <span class="plate-caption"><span>Hive Cakes Qatar</span><span>View project ↗</span></span>
+  <img src="assets/hive.webp" width="1280" height="720" fetchpriority="high" alt="Hive Cakes Qatar storefront">
+</a>
 </section>
 <section class="work section-wrap" id="work" aria-label="Projects">
 <div class="work-toolbar">
+<h2>Project index</h2>
 <div class="filters" role="group" aria-label="Filter projects">
 <button type="button" data-filter="All" aria-pressed="true">All work <span>10</span>
 </button>
@@ -33,235 +45,89 @@
 <button type="button" data-filter="Apps" aria-pressed="false">Apps <span>1</span>
 </button>
 </div>
-<span class="work-count" aria-live="polite">Showing 6 of 10 projects</span>
+
 </div>
-<div class="project-grid">
-<article class="project-card" data-category="Commerce" data-project="hive-cakes" >
-<a class="project-image peach" href="hive-cakes/index.html" aria-label="Explore Hive Cakes Qatar">
-<span class="project-index">01 / Qatar</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>qatar.hivefoods.com</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/hive.webp" alt="Hive Cakes Qatar website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="hive-cakes/index.html">Hive Cakes Qatar</a>
-</h3>
-<p>A colourful storefront that brings the joy of the product into the shopping experience.</p>
-</div>
-<span class="project-type">Commerce</span>
-</div>
+<p class="work-count" aria-live="polite">Showing 6 of 10 projects</p>
+<div class="catalogue">
+<article class="project-card" data-category="Commerce" data-project="hive-cakes">
+  <a class="entry" href="hive-cakes/index.html">
+    <img src="assets/hive.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>Hive Cakes Qatar</h3><span class="domain">Commerce · Qatar</span></div>
+    <p>A colourful storefront that brings the joy of the product into the shopping experience.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Websites" data-project="qd-industries" >
-<a class="project-image steel" href="qd-industries/index.html" aria-label="Explore QD Industries">
-<span class="project-index">02 / Qatar</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>qdindustries.com</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/qd-industries.webp" alt="QD Industries website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="qd-industries/index.html">QD Industries</a>
-</h3>
-<p>A corporate website connecting a group story with its specialist businesses.</p>
-</div>
-<span class="project-type">Websites</span>
-</div>
+<article class="project-card" data-category="Websites" data-project="qd-industries">
+  <a class="entry" href="qd-industries/index.html">
+    <img src="assets/qd-industries.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>QD Industries</h3><span class="domain">Websites · Qatar</span></div>
+    <p>A corporate website connecting a group story with its specialist businesses.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Websites" data-project="brite-medical" >
-<a class="project-image sky" href="brite-medical/index.html" aria-label="Explore Brite Medical Centre">
-<span class="project-index">03 / Qatar</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>britemedicalcentre.com</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/brite.webp" alt="Brite Medical Centre website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="brite-medical/index.html">Brite Medical Centre</a>
-</h3>
-<p>A patient-focused experience built around services, doctors and straightforward booking.</p>
-</div>
-<span class="project-type">Websites</span>
-</div>
+<article class="project-card" data-category="Websites" data-project="brite-medical">
+  <a class="entry" href="brite-medical/index.html">
+    <img src="assets/brite.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>Brite Medical Centre</h3><span class="domain">Websites · Qatar</span></div>
+    <p>A patient-focused experience built around services, doctors and straightforward booking.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Websites" data-project="avadhar-steels" >
-<a class="project-image sand" href="avadhar-steels/index.html" aria-label="Explore Avadhar Steels">
-<span class="project-index">04 / India</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>avadharsteels.in</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/avadhar.webp" alt="Avadhar Steels website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="avadhar-steels/index.html">Avadhar Steels</a>
-</h3>
-<p>An editorial materials catalogue, backed by a content editor the business can use.</p>
-</div>
-<span class="project-type">Websites</span>
-</div>
+<article class="project-card" data-category="Websites" data-project="avadhar-steels">
+  <a class="entry" href="avadhar-steels/index.html">
+    <img src="assets/avadhar.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>Avadhar Steels</h3><span class="domain">Websites · India</span></div>
+    <p>An editorial materials catalogue, backed by a content editor the business can use.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Websites" data-project="arabian-majlis" >
-<a class="project-image olive" href="arabian-majlis/index.html" aria-label="Explore Arabian Majlis">
-<span class="project-index">05 / India &amp; UAE</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>www.arabianmajlislyf.com</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/arabian-majlis.webp" alt="Arabian Majlis website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="arabian-majlis/index.html">Arabian Majlis</a>
-</h3>
-<p>An immersive hospitality website bringing food, atmosphere and a growing brand together.</p>
-</div>
-<span class="project-type">Websites</span>
-</div>
+<article class="project-card" data-category="Websites" data-project="arabian-majlis">
+  <a class="entry" href="arabian-majlis/index.html">
+    <img src="assets/arabian-majlis.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>Arabian Majlis</h3><span class="domain">Websites · India &amp; UAE</span></div>
+    <p>An immersive hospitality website bringing food, atmosphere and a growing brand together.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Websites" data-project="hillwood-india" >
-<a class="project-image clay" href="hillwood-india/index.html" aria-label="Explore Hillwood India">
-<span class="project-index">06 / India</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>hillwoodindia.com</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/hillwood.webp" alt="Hillwood India website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="hillwood-india/index.html">Hillwood India</a>
-</h3>
-<p>A product-led presence for a treated hardwood brand, from process to applications.</p>
-</div>
-<span class="project-type">Websites</span>
-</div>
+<article class="project-card" data-category="Websites" data-project="hillwood-india">
+  <a class="entry" href="hillwood-india/index.html">
+    <img src="assets/hillwood.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>Hillwood India</h3><span class="domain">Websites · India</span></div>
+    <p>A product-led presence for a treated hardwood brand, from process to applications.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Websites" data-project="natuas-labs" hidden>
-<a class="project-image lilac" href="natuas-labs/index.html" aria-label="Explore Natuas Labs">
-<span class="project-index">07 / India</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>natuaslabs.in</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/natuas.webp" alt="Natuas Labs website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="natuas-labs/index.html">Natuas Labs</a>
-</h3>
-<p>A science-led product website for a pharmaceutical and nutraceutical company.</p>
-</div>
-<span class="project-type">Websites</span>
-</div>
+<article class="project-card" data-category="Websites" data-project="natuas-labs">
+  <a class="entry" href="natuas-labs/index.html">
+    <img src="assets/natuas.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>Natuas Labs</h3><span class="domain">Websites · India</span></div>
+    <p>A science-led product website for a pharmaceutical and nutraceutical company.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Websites" data-project="ascent-group" hidden>
-<a class="project-image gold" href="ascent-group/index.html" aria-label="Explore Ascent Group">
-<span class="project-index">08 / UAE</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>ascentgroupae.com</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/ascent.webp" alt="Ascent Group website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="ascent-group/index.html">Ascent Group</a>
-</h3>
-<p>A service-led presence for a logistics and general trading business.</p>
-</div>
-<span class="project-type">Websites</span>
-</div>
+<article class="project-card" data-category="Websites" data-project="ascent-group">
+  <a class="entry" href="ascent-group/index.html">
+    <img src="assets/ascent.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>Ascent Group</h3><span class="domain">Websites · UAE</span></div>
+    <p>A service-led presence for a logistics and general trading business.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Websites" data-project="qd-metal" hidden>
-<a class="project-image mustard" href="qd-metal/index.html" aria-label="Explore QD Metal">
-<span class="project-index">09 / Qatar</span>
-<div class="browser-frame">
-<div class="browser-top">
-<span class="browser-dots" aria-hidden="true">● ● ●</span>
-<span>qdmetal.qa</span>
-<span aria-hidden="true">↗</span>
-</div>
-<img src="assets/qd-metal.webp" alt="QD Metal website screenshot" width="1280" height="720" loading="lazy">
-</div>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="qd-metal/index.html">QD Metal</a>
-</h3>
-<p>A service-focused website connecting industrial capability with responsible recycling.</p>
-</div>
-<span class="project-type">Websites</span>
-</div>
+<article class="project-card" data-category="Websites" data-project="qd-metal">
+  <a class="entry" href="qd-metal/index.html">
+    <img src="assets/qd-metal.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>QD Metal</h3><span class="domain">Websites · Qatar</span></div>
+    <p>A service-focused website connecting industrial capability with responsible recycling.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
-<article class="project-card" data-category="Apps" data-project="tab-cafe" hidden>
-<a class="project-image burgundy" href="tab-cafe/index.html" aria-label="Explore TAB Orders + Admin">
-<span class="project-index">10 / India</span>
-<div class="app-pair">
-<img src="assets/tab-orders.webp" alt="TAB Orders application with a demo order" width="1280" height="803" loading="lazy">
-<img src="assets/tab-admin.webp" alt="TAB Admin dashboard with demo data" width="1280" height="1748" loading="lazy">
-</div>
-<span class="demo-label">Real product screens · Demo data</span>
-<span class="project-open" aria-hidden="true">↗</span>
-</a>
-<div class="project-meta">
-<div>
-<h3>
-<a href="tab-cafe/index.html">TAB Orders + Admin</a>
-</h3>
-<p>Two connected applications for the people taking orders and the people running the business.</p>
-</div>
-<span class="project-type">Apps</span>
-</div>
+<article class="project-card" data-category="Apps" data-project="tab-cafe">
+  <a class="entry" href="tab-cafe/index.html">
+    <img src="assets/tab-orders.webp" width="128" height="82" loading="lazy" alt="">
+    <div><h3>TAB Orders + Admin</h3><span class="domain">Apps · India</span></div>
+    <p>Two connected applications for the people taking orders and the people running the business.</p>
+    <span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </article>
 </div>
 <div class="more-work">
