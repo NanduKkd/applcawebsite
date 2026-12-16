@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 185" role="img" aria-label="Layout diagram for Physician-patient platform">
+                  <rect x="8" y="8" width="404" height="169" fill="none" stroke="#1C1B19" stroke-width="1"/>
+                  <line x1="210" y1="8" x2="210" y2="177" stroke="#1C1B19" stroke-width="1"/>
+                  <text x="24" y="32" font-family="DM Sans, sans-serif" font-size="11" fill="#514E48">Messages</text>
+                  <rect x="24" y="48" width="128" height="24" fill="none" stroke="#1C1B19"/>
+                  <rect x="64" y="84" width="128" height="24" fill="#1C1B19"/>
+                  <rect x="24" y="120" width="142" height="24" fill="none" stroke="#7A756D"/>
+                  <text x="228" y="32" font-family="DM Sans, sans-serif" font-size="11" fill="#514E48">Documents &amp; AI</text>
+                  <rect x="228" y="48" width="166" height="52" fill="none" stroke="#9A3412" stroke-dasharray="4 3"/>
+                  <text x="242" y="78" font-family="DM Sans, sans-serif" font-size="11" font-weight="500" fill="#9A3412">AI assistant</text>
+                  <line x1="228" y1="124" x2="394" y2="124" stroke="#D6D0C5"/>
+                  <line x1="228" y1="148" x2="394" y2="148" stroke="#D6D0C5"/>
+                  <rect x="228" y="114" width="96" height="5" fill="#1C1B19"/>
+                  <rect x="228" y="138" width="120" height="5" fill="#514E48"/>
+                </svg>
